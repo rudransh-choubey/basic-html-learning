@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/contact-me">
+        <label for="name">User name:</label>
+        <input type="text" id="name"><br>
+        <label for="pass">Password: </label>
+        <input type="password" id="pass"><br>
+        Date: <input type="date"><br>
+        File: <input type="file"><br>
+        Range: <input type="range"><br>
+        <header>Radio input type</header>
+        <form action="">
+            <label for="male">male:</label>
+            <input type="radio" id="male" name="gender" value="male"><br>
+            <label for="female">female:</label>
+            <input type="radio" id="female" name="gender" value="female"><br>
+            <label for="other">other:</label>
+            <input type="radio" id="other" name="gender" value="other">
+        </form>
+        <header>Checkbox input type</header>
+        <form >
+            apple:<input type="checkbox" name="fruit" id="apple" value="apple"><br>
+            banana:<input type="checkbox" name="fruit" id="banana" value="banana"><br>
+            kiwi:<input type="checkbox" name="fruit" id="kiwi" value="kiwi">
+        </form>
+        <header>select input type</header>
+        <form >
+            <label for="fruit">Fruit you like:</label>
+            <select name="fruit" id="fruit">
+                <option value="apple">apple</option><br>
+                <option value="banana">banana</option><br>
+                <option value="kiwi">kiwi</option>
+            </select>
+        </form>
+        <header>Text area</header>
+        <form>
+            <textarea name="story" id="story">
+                Write a story
+            </textarea>
+        </form>
+        <input type="submit">
+    </form>
+</body>
+</html>
